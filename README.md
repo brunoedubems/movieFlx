@@ -1,59 +1,56 @@
-# Movieflx
+🎬 Movie Flix
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.4.
+Este projeto tem como objetivo a construção da interface do Movie Flix, seguindo fielmente o layout definido no Figma.
 
-## Development server
+A ideia é desenvolver a aplicação de forma incremental, começando pela camada visual e evoluindo até a integração completa com o backend.
 
-To start a local development server, run:
+🧩 Etapas do Desenvolvimento
+1️⃣ Layout e Interface (Frontend)
 
-```bash
-ng serve
-```
+O layout da aplicação será baseado no design disponibilizado no Figma.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Nesta fase, o foco é exclusivamente na estrutura visual, componentes e experiência do usuário.
 
-## Code scaffolding
+Ainda não haverá integração real com backend.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+2️⃣ Utilização de Mocks
 
-```bash
-ng generate component component-name
-```
+Inicialmente, os dados exibidos na aplicação serão simulados através de Mocks.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+Isso permite o desenvolvimento e testes da interface de forma desacoplada, seguindo boas práticas como:
 
-```bash
-ng generate --help
-```
+Separação de responsabilidades (Clean Code)
 
-## Building
+Facilidade de manutenção
 
-To build the project run:
+Evolução incremental do sistema
 
-```bash
-ng build
-```
+3️⃣ Integração com Backend em Java
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Após a finalização do layout e validação da interface, os mocks serão substituídos por dados reais.
 
-## Running unit tests
+A aplicação passará a consumir o backend desenvolvido em Java, utilizando APIs REST.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+Essa etapa permitirá:
 
-```bash
-ng test
-```
+Integração completa frontend ↔ backend
 
-## Running end-to-end tests
+Comunicação via HTTP
 
-For end-to-end (e2e) testing, run:
+Consumo de endpoints reais
 
-```bash
-ng e2e
-```
+🛠️ Tecnologias (exemplo)
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+Frontend: Angular
 
-## Additional Resources
+Backend: Java (Spring Boot)
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Comunicação: API REST
+
+📌 Observações
+
+O projeto segue princípios de Clean Code e organização modular.
+
+A evolução por etapas facilita testes, manutenção e entendimento do código.
+
+Esse fluxo é bastante comum em projetos reais e muito bem visto em entrevistas técnicas.
